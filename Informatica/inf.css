@@ -1,0 +1,208 @@
+:root {
+    --turquoise: #20B2AA;
+    --purple: #8A2BE2;
+    --light-turquoise: #E0FFFF;
+    --light-purple: #E6E6FA;
+    --light-purple-hov: #c6c6f9;
+} /* обозвали цвета, чтобы не писать цифрами */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, var(--light-turquoise), var(--light-purple));
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+} /*редачим фон общийБ положение по экрану и тд*/
+
+
+.page {
+    display: none;
+}
+.active {
+    display: block;
+    /* display: flow-root; */
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    /* text-align: center;
+    padding-bottom: 40px; */
+}
+
+header {
+    background: linear-gradient(to right, var(--turquoise), var(--purple));
+    color: white;
+    padding: 25px;
+    text-align: center;
+} /*блок заголовка*/
+
+.content {
+    padding: 30px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+h2 {
+    /* font: weight 1px; */
+    font-size: 1.5rem;
+    /* margin-top: 10px; */
+    margin-bottom: 10px;
+    /* border:#8A2BE2; */
+}
+
+
+.welcome-text {
+    text-align: center;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+.instructions {
+    background-color: #f0f8ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border-left: 5px solid var(--purple);
+}
+.instructions h3 {
+    color: var(--purple);
+    margin-bottom: 10px;
+}
+.instructions ul {
+    padding-left: 20px;
+}
+.instructions li {
+    margin-bottom: 8px;
+}
+
+
+.question {
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    border-left: 5px solid var(--turquoise);
+}
+
+.question-number {
+    font-weight: bold;
+    color: var(--purple);
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.question-text {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.answer-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.answer-input:focus {
+    border-color: var(--turquoise);
+    outline: none;
+}
+
+.result-container {
+    text-align: center;
+    padding: 30px;
+}
+.result-score {
+    font-size: 4rem;
+    font-weight: bold;
+    color: var(--purple);
+    margin: 20px 0;
+}
+.result-message {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+
+.progress-bar {
+    height: 8px;
+    background-color: #eee;
+    border-radius: 4px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+.progress {
+    height: 100%;
+    background: linear-gradient(to right, var(--turquoise), var(--purple));
+    width: 0%;
+    transition: width 0.5s;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--turquoise);
+    color: white;
+}
+.btn-primary:hover {
+    background-color: #1a9c95;
+}
+.btn-secondary {
+    background-color: var(--purple);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #7a1fd2;
+}
+
+.btn-light{
+    background-color: var(--light-purple);
+    /* background-color: #f0f8ff; */
+    color: #8A2BE2;
+}
+.btn-light:hover{
+    background-color: var(--light-purple-hov);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid var(--purple);
+    color: var(--purple);
+}
+.btn-outline:hover {
+    background-color: var(--light-purple);
+}

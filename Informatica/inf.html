@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест по информатике</title>
+    <link rel="stylesheet" href="inf.css">
+    <!-- <script src="/Informatica/inf.js"></script> -->
+    <!-- <script>alert(1);</script> -->
+    <!-- <link rel="stylesheet" href="Folders"> -->
+    
+</head>
+<body>
+    
+    <div class="container">
+        <header>
+            <h1>Информатика</h1>
+            <h2>а &#128073;ТЫ&#128072; готов к ЕГЭ по информатике?</h2>
+        </header>
+
+        <div class = "content">
+            <div id="welcome-page" class = "page active">
+
+                <div class = "welcome-text">
+                    <h1>Дорогой гость!</h1>
+                    <p>Единый государственный экзамен всё ближе. </p>
+                    <p>Проверь свои знания на базе школьной программы</p>
+                </div>
+                <div class = "instructions">
+                    <h3>Инструкция:</h3>
+                        <ul>
+                            <li>Тест состоит из 5 вопросов, по одному из некоторых разделов ЕГЭ по информатике</li>
+                            <li>На каждый вопрос нужно ввести ответ в соответствующее поле</li>
+                            <li>Ответы указывайте в формате числа (без каких-либо дополнительных символов)</li>
+                            <li>После ответа на все вопросы вы увидите свой результат</li>
+                            <!-- <li>Используйте десятичные дроби через запятую (например, 0,25)</li> -->
+                        </ul>
+                </div>
+                <div class="buttons">
+                    <button id="start-btn" class="btn-primary">Начать тест</button>
+                    <button id="back2manu-btn" class="btn-light">Вернуться к выбору предмета</button>
+                </div>
+            </div>
+            
+            <div id = "test-page" class = "page">
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+
+                <div id = "question-container">
+                    <!-- обновляются js -->
+                </div>
+                <div class = "buttons">
+                    <button id = "prev-btn" class = "btn-outline">Назад</button>
+                    <button id = "next-btn" class = "btn-primary">Далее</button>
+                </div>
+            </div>
+
+            <div id="result-page" class="page">
+                <div class = "result-container">
+                    <h2>Результаты теста</h2>
+                    <div id = "score" class = "result-score">0/5</div>
+                    <div id = "result-message" class = "result-message"></div>
+
+                    <div class="buttons">
+                        <button id="restart-btn" class="btn-secondary">Пройти тест снова</button>
+                        <button id="reback2manu-btn" class="btn btn-light">Вернуться к выбору предмета</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/Informatica/inf.js"></script>
+</body>
